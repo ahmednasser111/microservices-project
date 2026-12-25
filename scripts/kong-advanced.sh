@@ -87,7 +87,7 @@ setup_jwt_auth() {
         '{
             "algorithm": "HS256",
             "key": "microservices-jwt-key",
-            "secret": "01aee198bd1475f54ba9fbc7663430a8e659d8755b550fcb322008f0f66d3719"
+            "secret": "'"${JWT_SECRET:?set JWT_SECRET}"'"
         }' \
         "Creating JWT credentials for consumer"
 

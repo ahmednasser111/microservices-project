@@ -1,6 +1,6 @@
 # 🚀 Kong API Gateway for Microservices
 
-A production-ready Kong API Gateway setup for managing Auth and Chat microservices with advanced features like JWT authentication, rate limiting, monitoring, and more.
+Kong API gateway for [Loopwire](https://github.com/ahmednasser111/loopwire). It routes requests to the [auth](https://github.com/ahmednasser111/auth-service) and [chat](https://github.com/ahmednasser111/chat-service) services and applies rate limits. The services check JWTs themselves.
 
 ## 🏗️ Architecture Overview
 
@@ -31,9 +31,7 @@ A production-ready Kong API Gateway setup for managing Auth and Chat microservic
 ### Core Kong Features
 
 - ✅ **API Gateway**: Single entry point for all microservices
-- ✅ **Load Balancing**: Distribute traffic across service instances
 - ✅ **Rate Limiting**: Protect services from abuse
-- ✅ **Authentication**: JWT, API Key, OAuth2 support
 - ✅ **SSL/TLS Termination**: Handle HTTPS encryption
 - ✅ **Request/Response Transformation**: Modify requests and responses
 - ✅ **Logging & Monitoring**: Comprehensive observability
